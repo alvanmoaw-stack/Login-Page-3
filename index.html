@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Login Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <main class="login-container">
+      <div class="login-box">
+        <!-- Form Section -->
+        <section class="form-section">
+          <header class="form-header">
+  <h1>Login</h1>
+  <p>Enter your credentials</p>
+</header>
+
+<form class="login-form" id="loginForm">
+   <div class="input-group">
+     <label for="username">Username:</label>
+     <input
+        type="text"
+        id="username"
+        placeholder="Enter username"
+        required
+      />
+   </div>
+
+   <div class="input-group">
+      <label for="password">Password:</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Enter password"
+        required
+       />
+   </div>
+
+   <button type="submit" class="login-btn">Login</button>
+</form>
+
+<footer class="form-footer">
+   <p>Test credentials: student / password123</p>
+</footer>
+        </section>
+
+        <!-- Image Section -->
+        <section class="image-section">
+          <h2>Welcome</h2>
+<p>Please login to continue</p>
+
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

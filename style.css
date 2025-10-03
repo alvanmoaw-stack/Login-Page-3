@@ -1,0 +1,120 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+   background-image: url(/img/WhatsApp\ Image\ 2025-09-12\ at\ 13.46.21.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* Center the login box */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Login box with two sections */
+.login-box {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  width: 700px;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Form section (left side) */
+.form-section {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Image section (right side) */
+.image-section {
+  flex: 1;
+  background-image: url(/img/WhatsApp\ Image\ 2025-08-09\ at\ 06.03.48.jpeg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  color: white;
+  
+}
+
+/* Form header styling */
+.form-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-header h1 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.form-header p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Form footer styling */
+.form-footer {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.form-footer p {
+  color: #666;
+  font-size: 12px;
+}
+
+/* Form styles */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group input {
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.login-btn {
+  background: blue;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .login-box {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  .image-section {
+    display: none;
+  }
+}
